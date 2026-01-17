@@ -1,5 +1,18 @@
 # WhatsApp Bot Deployment Guide
 
+This guide provides instructions for deploying the WhatsApp group chat bot.
+
+## 🔴 Security Warning
+
+**Your bot's security is your responsibility.** The files and directories listed below contain sensitive information. **Never share them or commit them to version control.**
+
+*   `.wwebjs_auth/`: This directory contains your WhatsApp session credentials. Anyone with access to this folder can take over your WhatsApp account.
+*   `config.json`: This file may contain sensitive keywords or other configurable data.
+
+Protect these files as you would protect your password.
+
+---
+
 This guide provides instructions for deploying the WhatsApp group chat bot you requested. As discussed, running this type of bot 24/7 reliably on a completely free platform is challenging due to its technical requirements (persistent browser session).
 
 Here are the recommended options:
@@ -13,7 +26,7 @@ This is the easiest way to get started, but it requires a computer that is alway
 *   NPM (usually included with Node.js).
 
 **Steps:**
-1.  **Download the Code:** You will receive a zip file containing the bot code (`index.js`, `package.json`). Extract it to a folder on your computer (e.g., `whatsapp-bot`).
+1.  **Download the Code:** You will receive a zip file containing the bot code (`index.js`, `package.json`, `config.json`). Extract it to a folder on your computer (e.g., `whatsapp-bot`).
 2.  **Open Terminal/Command Prompt:** Navigate to the folder where you extracted the code (e.g., `cd path/to/whatsapp-bot`).
 3.  **Install Dependencies:** Run the command: `npm install`
 4.  **Run the Bot:** Start the bot using the command: `node index.js`
