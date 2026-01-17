@@ -1,0 +1,21 @@
+{
+  "language": "Sudanese Arabic",
+  "inappropriateKeywords": [
+    "badword_example1",
+    "offensive_term_example"
+  ],
+  "responses": {
+    "sudanese_arabic": {
+      "question": "والله سؤالك سمح، لكن حالياً ما عندي ليهو إجابة واضحة.",
+      "greeting": "عليكم السلام ورحمة الله! كيف الحال والأحوال؟",
+      "laugh": "هههههه ضحكتني والله! ربنا يديم الضحكة.",
+      "thanks": "عفواً! في الخدمة دايماً."
+    },
+    "english": {
+      "question": "That's an interesting question! I need more information to answer that accurately.",
+      "greeting": "Hello there! How can I help?",
+      "laugh": "Haha! That's funny!",
+      "thanks": "You're welcome!"
+    }
+  }
+}

@@ -1,2 +1,12 @@
+# Node.js
 node_modules/
+npm-debug.log
+yarn-error.log
+
+# WhatsApp Web JS session data
+# 🔴 CRITICAL: This directory contains session credentials.
+# NEVER commit it to version control.
 .wwebjs_auth/
+
+# Environment files
+.env
